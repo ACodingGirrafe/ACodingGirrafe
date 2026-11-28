@@ -1,7 +1,3 @@
-### hi, i'm Sebastian 👋
-
-I like planes, I design PCBs badly and I'm learning to code. I larp, therefore I am.
-
 #### 🔧 What I'm building
 
 | Project | What it is | Status |
