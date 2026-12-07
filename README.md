@@ -10,7 +10,7 @@ All my KiCad boards live in [kicad-projects](https://github.com/ACodingGirrafe/k
 
 #### 🧰 Stuff I use
 
-KiCad · ESP32 · Python · Ubuntu Server · Docker
+KiCad · Fusion360 · ESP32 · Python · C · Ubuntu Server · Docker 
 
 #### 📈 Currently
 
